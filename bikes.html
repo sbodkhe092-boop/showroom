@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SB Luxury | Car Collection</title>
+    <style>
+        body {
+            background-color: #050505;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+        }
+
+        /* Navigation */
+        .sub-nav {
+            padding: 30px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1a1a1a;
+        }
+
+        .back-link {
+            color: #d4af37;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        .page-title {
+            font-size: 1.5rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        /* Filter Buttons */
+        .filter-container {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .filter-btn {
+            background: none;
+            border: 1px solid #333;
+            color: #888;
+            padding: 10px 25px;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: 0.3s;
+            text-transform: uppercase;
+            font-size: 0.7rem;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            border-color: #d4af37;
+            color: #d4af37;
+        }
+
+        /* Bike Grid */
+        .bike-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            padding: 0 10% 100px 10%;
+        }
+
+        .bike-item {
+            background: #111;
+            border: 1px solid #222;
+            transition: 0.4s;
+            overflow: hidden;
+        }
+
+        .bike-item:hover {
+            border-color: #d4af37;
+            transform: translateY(-5px);
+        }
+
+        .bike-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .bike-info {
+            padding: 25px;
+        }
+
+        .bike-info h3 {
+            margin: 0;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+        }
+
+        .bike-info p {
+            color: #666;
+            font-size: 0.9rem;
+            margin: 10px 0;
+        }
+
+        .price {
+            display: block;
+            color: #d4af37;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Logic for Filtering */
+        .show {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="sub-nav">
+        <a href="index.html" class="back-link">← Back to Showroom</a>
+        <div class="page-title">The Bike Collection</div>
+    </nav>
+
+    <section class="bike-grid">
+
+        <div class="bike-item hyper">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=800"
+                    alt="Ducati Panigale V4 R">
+                <span class="badge">Flagship</span>
+            </div>
+            <div class="bike-info">
+                <h3>Ducati Panigale V4 R</h3>
+                <p>998cc | 221 BHP | 330 km/h Top Speed</p>
+                <div class="price">$84,990</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="bike-item hyper">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=800"
+                    alt="Triumph Thruxton RS">
+                <span class="badge">Classic</span>
+            </div>
+            <div class="bike-info">
+                <h3>Triumph Thruxton RS</h3>
+                <p>1200cc | Café Racer Styling | RS Components</p>
+                <div class="price">$17,500</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="bike-item electric">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1615172282427-9a57ef2d142e?q=80&w=800" alt="BMW M 1000 RR">
+                <span class="badge">Competition</span>
+            </div>
+            <div class="bike-info">
+                <h3>BMW M 1000 RR</h3>
+                <p>999cc | Carbon Aero Winglets | 212 HP</p>
+                <div class="price">$38,000</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="bike-item suv">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?q=80&w=800"
+                    alt="Ducati Diavel V4 RS">
+                <span class="badge">Limited</span>
+            </div>
+            <div class="bike-info">
+                <h3>Ducati Diavel V4 RS</h3>
+                <p>V4 Desmosedici | Dry Clutch | Titanium</p>
+                <div class="price">$32,500</div>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="bike-item hyper">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=800"
+                    alt="Kawasaki Ninja ZX-10R">
+                <span class="badge">New Arrival</span>
+            </div>
+            <div class="bike-info">
+                <h3>Kawasaki Ninja ZX-10R</h3>
+                <p>998cc | Integrated Winglets | WSBK Tech</p>
+                <div class="price">$22,000</div>
+                <a href="#" class="details-btn">View Specs</a>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="filter.js">
+        function filterSelection(c) {
+            var x, i;
+            x = document.getElementsByClassName("car-item");
+            if (c == "all") c = "";
+            for (i = 0; i < x.length; i++) {
+                w3RemoveClass(x[i], "show");
+                if (x[i].className.indexOf(c) > -1) w3AddClass(x[i], "show");
+            }
+        }
+
+        function w3AddClass(element, name) {
+            var i, arr1, arr2;
+            arr1 = element.className.split(" ");
+            arr2 = name.split(" ");
+            for (i = 0; i < arr2.length; i++) {
+                if (arr1.indexOf(arr2[i]) == -1) { element.className += " " + arr2[i]; }
+            }
+        }
+
+        function w3RemoveClass(element, name) {
+            var i, arr1, arr2;
+            arr1 = element.className.split(" ");
+            arr2 = name.split(" ");
+            for (i = 0; i < arr2.length; i++) {
+                while (arr1.indexOf(arr2[i]) > -1) {
+                    arr1.splice(arr1.indexOf(arr2[i]), 1);
+                }
+            }
+            element.className = arr1.join(" ");
+        }
+
+        // Set active button
+        var btnContainer = document.querySelector(".filter-container");
+        var btns = btnContainer.getElementsByClassName("filter-btn");
+        for (var i = 0; i < btns.length; i++) {
+            btns[i].addEventListener("click", function () {
+                var current = document.getElementsByClassName("active");
+                current[0].className = current[0].className.replace(" active", "");
+                this.className += " active";
+            });
+        }
+
+        // Execute on load
+        filterSelection("all");
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SB Luxury | Book a Private Viewing</title>
+    <style>
+        :root {
+            --gold: #d4af37;
+            --obsidian: #050505;
+            --card-bg: #111111;
+            --text-muted: #888888;
+            --white: #ffffff;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--obsidian);
+            color: var(--white);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        /* Fixed Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        .back-link {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Booking Container */
+        .booking-card {
+            background: var(--card-bg);
+            width: 100%;
+            max-width: 600px;
+            padding: 60px;
+            border: 1px solid #222;
+            text-align: center;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.8);
+            margin-top: 80px;
+        }
+
+        .booking-card h1 {
+            font-size: 2.2rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .booking-card p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 40px;
+        }
+
+        /* Form Styling */
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .full-width {
+            grid-column: span 2;
+        }
+
+        label {
+            display: block;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        input, select {
+            width: 100%;
+            background: #050505;
+            border: 1px solid #333;
+            padding: 15px;
+            color: white;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        input:focus {
+            border-color: var(--gold);
+        }
+
+        .confirm-btn {
+            width: 100%;
+            padding: 18px;
+            background: var(--gold);
+            color: black;
+            border: none;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-top: 20px;
+        }
+
+        .confirm-btn:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 600px) {
+            .form-grid { grid-template-columns: 1fr; }
+            .full-width { grid-column: span 1; }
+            .booking-card { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="back-link">← Return to Showroom</a>
+    </nav>
+
+    <div class="booking-card">
+        <h1>Private Viewing</h1>
+        <p>Schedule an exclusive appointment to explore our collection.</p>
+
+        <form action="#">
+            <div class="form-grid">
+                <div class="form-group full-width">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="email@address.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone</label>
+                    <input type="tel" placeholder="+1 (000) 000-0000" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Date</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Time</label>
+                    <select>
+                        <option>Morning (10:00 - 12:00)</option>
+                        <option>Afternoon (13:00 - 16:00)</option>
+                        <option>Evening (17:00 - 19:00)</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>Vehicle of Interest</label>
+                    <select>
+                        <option>General Collection</option>
+                        <option>Hypercar Series</option>
+                        <option>Elite Bikes</option>
+                        <option>Specific Model (Mention in Notes)</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="confirm-btn">Request Reservation</button>
+        </form>
+    </div>
+
+</body>
+</html>

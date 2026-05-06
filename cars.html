@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SB Luxury | Car Collection</title>
+  <style>
+    body {
+    background-color: #050505;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+/* Navigation */
+.sub-nav {
+    padding: 30px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+.back-link {
+    color: #d4af37;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.page-title {
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+/* Filter Buttons */
+.filter-container {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.filter-btn {
+    background: none;
+    border: 1px solid #333;
+    color: #888;
+    padding: 10px 25px;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+}
+
+.filter-btn:hover, .filter-btn.active {
+    border-color: #d4af37;
+    color: #d4af37;
+}
+
+/* Car Grid */
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    padding: 0 10% 100px 10%;
+}
+
+.car-item {
+    background: #111;
+    border: 1px solid #222;
+    transition: 0.4s;
+    overflow: hidden;
+}
+
+.car-item:hover {
+    border-color: #d4af37;
+    transform: translateY(-5px);
+}
+
+.car-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.car-info {
+    padding: 25px;
+}
+
+.car-info h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.car-info p {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 10px 0;
+}
+
+.price {
+    display: block;
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Logic for Filtering */
+.show { display: block; }
+  </style>
+</head>
+<body>
+
+    <nav class="sub-nav">
+        <a href="index.html" class="back-link">← Back to Showroom</a>
+        <div class="page-title">The Car Collection</div>
+    </nav>
+
+    <section class="car-grid">
+    
+    <div class="car-item hyper">
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=1000&auto=format&fit=crop" alt="Aston Martin DBS">
+            <span class="tag">New Arrival</span>
+        </div>
+        <div class="car-info">
+            <h3>Aston Martin DBS</h3>
+            <p>V12 Engine | 715 HP</p>
+            <div class="price">$316,000</div>
+            <a href="#" class="view-btn">View Details</a>
+        </div>
+    </div>
+
+    <div class="car-item hyper">
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1000&auto=format&fit=crop" alt="Porsche 911 GT3">
+            <span class="tag">Sold</span>
+        </div>
+        <div class="car-info">
+            <h3>Porsche 911 GT3</h3>
+            <p>4.0L Flat-Six | Aero Kit</p>
+            <div class="price">$161,000</div>
+            <a href="#" class="view-btn">View Details</a>
+        </div>
+    </div>
+
+    <div class="car-item electric">
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=1000&auto=format&fit=crop" alt="Rimac Nevera">
+            <span class="tag">Electric</span>
+        </div>
+        <div class="car-info">
+            <h3>Rimac Nevera</h3>
+            <p>1914 HP | 0-60 in 1.85s</p>
+            <div class="price">$2,400,000</div>
+            <a href="#" class="view-btn">View Details</a>
+        </div>
+    </div>
+
+    <div class="car-item suv">
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1621135802920-133df287f89c?q=80&w=1200&auto=format&fit=crop" alt="Lamborghini Urus">
+            <span class="tag">In Stock</span>
+        </div>
+        <div class="car-info">
+            <h3>Lamborghini Urus S</h3>
+            <p>V8 Twin-Turbo | 666 HP</p>
+            <div class="price">$230,000</div>
+            <a href="#" class="view-btn">View Details</a>
+        </div>
+    </div>
+
+    <div class="car-item hyper">
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1621135802920-133df287f89c?q=80&w=1000&auto=format&fit=crop" alt="Bugatti Mistral">
+            <span class="tag">Limited 1/99</span>
+        </div>
+        <div class="car-info">
+            <h3>Bugatti Mistral</h3>
+            <p>W16 Roadster | 1578 HP</p>
+            <div class="price">$5,000,000</div>
+            <a href="#" class="view-btn">View Details</a>
+        </div>
+    </div>
+
+    <div class="car-item hyper">
+        <div class="img-container">
+            <img src="image/rolls royal drop tail.webp" alt="Rolls-Royce Droptail">
+            <span class="tag">Bespoke</span>
+        </div>
+        <div class="car-info">
+            <h3>Rolls-Royce Droptail</h3>
+            <p>V12 Coachbuild | La Rose Noire</p>
+            <div class="price">$30,000,000</div>
+            <a href="#" class="view-btn">Inquire</a>
+        </div>
+    </div>
+
+    <div class="car-item electric">
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1000&auto=format&fit=crop" alt="BMW iX3 2026">
+            <span class="tag">Next-Gen EV</span>
+        </div>
+        <div class="car-info">
+            <h3>BMW iX3 (2026)</h3>
+            <p>Neue Klasse | 800km Range</p>
+            <div class="price">$85,000</div>
+            <a href="#" class="view-btn">Reserve Now</a>
+        </div>
+    </div>
+
+</section>
+
+    <script src="filter.js">
+        function filterSelection(c) {
+  var x, i;
+  x = document.getElementsByClassName("car-item");
+  if (c == "all") c = "";
+  for (i = 0; i < x.length; i++) {
+    w3RemoveClass(x[i], "show");
+    if (x[i].className.indexOf(c) > -1) w3AddClass(x[i], "show");
+  }
+}
+
+function w3AddClass(element, name) {
+  var i, arr1, arr2;
+  arr1 = element.className.split(" ");
+  arr2 = name.split(" ");
+  for (i = 0; i < arr2.length; i++) {
+    if (arr1.indexOf(arr2[i]) == -1) {element.className += " " + arr2[i];}
+  }
+}
+
+function w3RemoveClass(element, name) {
+  var i, arr1, arr2;
+  arr1 = element.className.split(" ");
+  arr2 = name.split(" ");
+  for (i = 0; i < arr2.length; i++) {
+    while (arr1.indexOf(arr2[i]) > -1) {
+      arr1.splice(arr1.indexOf(arr2[i]), 1);     
+    }
+  }
+  element.className = arr1.join(" ");
+}
+
+// Set active button
+var btnContainer = document.querySelector(".filter-container");
+var btns = btnContainer.getElementsByClassName("filter-btn");
+for (var i = 0; i < btns.length; i++) {
+  btns[i].addEventListener("click", function(){
+    var current = document.getElementsByClassName("active");
+    current[0].className = current[0].className.replace(" active", "");
+    this.className += " active";
+  });
+}
+
+// Execute on load
+filterSelection("all");
+    </script>
+</body>
+</html>
